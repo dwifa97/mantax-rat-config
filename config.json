@@ -1,0 +1,11 @@
+{
+  "base_url": "https://apirat.otax.fun",
+  "app_name": "MANTA X2",
+  "logo_url": "https://files.catbox.moe/fi1fpt.jpg",
+  "webview_url": "https://www.google.com",
+  "rat_vps": {
+    "status": "pending",
+    "domain": "apirat.otax.fun",
+    "note": "Point CF A record ke VPS RAT baru setelah ready"
+  }
+}
